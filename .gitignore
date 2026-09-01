@@ -1,0 +1,19 @@
+node_modules/
+dist/
+build/
+
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Generated Prisma client
+server/src/generated/
+
+# Face detection weights (large binaries, fetched during setup)
+server/models/*.bin
+
+.DS_Store
+*.log
+npm-debug.log*
+.tmp/

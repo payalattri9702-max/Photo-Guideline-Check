@@ -1,0 +1,25 @@
+generator client {
+  provider     = "prisma-client"
+  output       = "../src/generated/prisma"
+  moduleFormat = "cjs"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Image {
+  id              String   @id @default(uuid())
+  originalName    String
+  url             String
+  format          String
+  width           Int
+  height          Int
+  pHash           String?
+  status          String
+  rejectionReason String?
+  createdAt       DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([status])
+}
