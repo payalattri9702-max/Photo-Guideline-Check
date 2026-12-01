@@ -1,4 +1,4 @@
-# Aragon.ai — Photo Guideline Check
+#  Photo Guideline Checker
 
 Full-stack photo intake flow. Users drop in photos, each one is validated against
 a set of guidelines (format, resolution, sharpness, exactly one reasonably large
